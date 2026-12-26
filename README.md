@@ -130,5 +130,4 @@ Synthetic fallback data is included if dataset loading fails. Results generated 
 ---
 
 ## 📄 License
-
-Add the appropriate license information here if the repository includes a LICENSE file.
+This project is licensed under the MIT License.
