@@ -46,9 +46,9 @@ NeuroDecide-GAN is a multimodal deep learning framework that explores adversaria
 ## 📂 Project Structure
 
 ```text
-NeuroDecide-GAN/
+NeuroDecide-Multimodal-GAN/
 │
-├── NeuroDecide-GAN.ipynb       # Complete training and evaluation pipeline
+├── neuro.ipynb       # Complete training and evaluation pipeline
 │
 └── NeuroDecideGAN_outputs/
     ├── figures/                # Generated plots and visualizations
